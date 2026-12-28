@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://otuusq3hkyav"]
+
+[ext_resource type="PackedScene" uid="uid://blk0k144t0g10" path="res://Character/CharacterModel/Character.tscn" id="1_dilhk"]
+[ext_resource type="PackedScene" uid="uid://cjsadqs4i43vv" path="res://Assets/staticbodies/platform.tscn" id="2_3mhv4"]
+[ext_resource type="PackedScene" uid="uid://b7eahu6qy7qnf" path="res://Assets/staticbodies/platform_long.tscn" id="3_3mhv4"]
+
+[node name="Level1" type="Node2D" unique_id=1313374651]
+
+[node name="CharacterBody2D" parent="." unique_id=1751941242 instance=ExtResource("1_dilhk")]
+position = Vector2(146, 138)
+unlock_double_jump = true
+unlock_dash = true
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1846487474]
+position = Vector2(0, -24)
+zoom = Vector2(1.7, 1.7)
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_left_margin = 0.08
+drag_top_margin = 0.08
+drag_right_margin = 0.08
+drag_bottom_margin = 0.08
+
+[node name="Platform" parent="." unique_id=195105360 instance=ExtResource("2_3mhv4")]
+position = Vector2(189, 206)
+
+[node name="Platform2" parent="." unique_id=802579760 instance=ExtResource("2_3mhv4")]
+position = Vector2(331, 206)
+
+[node name="Platform3" parent="." unique_id=1724879147 instance=ExtResource("2_3mhv4")]
+position = Vector2(244, 124)
+
+[node name="Platform4" parent="." unique_id=179126975 instance=ExtResource("2_3mhv4")]
+position = Vector2(512, 260)
+
+[node name="Platform5" parent="." unique_id=430189492 instance=ExtResource("2_3mhv4")]
+position = Vector2(728, 262)
+
+[node name="Platform6" parent="." unique_id=1670769663 instance=ExtResource("2_3mhv4")]
+position = Vector2(878, 193)
+
+[node name="Platform7" parent="." unique_id=743540240 instance=ExtResource("3_3mhv4")]
+position = Vector2(279, 428)
+
+[node name="Platform8" parent="." unique_id=1111030066 instance=ExtResource("3_3mhv4")]
+position = Vector2(852, 428)
+
+[node name="Platform9" parent="." unique_id=1246449424 instance=ExtResource("2_3mhv4")]
+position = Vector2(852, 334)

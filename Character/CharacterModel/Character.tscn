@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://blk0k144t0g10"]
+
+[ext_resource type="Script" uid="uid://iqounwl3o75f" path="res://Character/CharacterScripts/PlayerController.gd" id="1_hepxc"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_3i1v4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m6uo5"]
+size = Vector2(20, 48)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1751941242]
+script = ExtResource("1_hepxc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1574355240]
+position = Vector2(1.1920929e-07, 5)
+scale = Vector2(18, 46.000004)
+texture = SubResource("CanvasTexture_3i1v4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=648422282]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_m6uo5")
